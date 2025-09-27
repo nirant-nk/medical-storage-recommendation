@@ -1,0 +1,71 @@
+Date,MedicineName,Category,Quantity,UnitPrice,TotalPrice,Season,Month
+2024-01-15,Paracetamol 500mg,Pain Relief,25,₹2.50,₹62.50,Winter,1
+2024-01-20,Amoxicillin 250mg,Antibiotic,15,₹5.00,₹75.00,Winter,1
+2024-01-25,Cough Syrup 100ml,Cough Relief,8,₹45.00,₹360.00,Winter,1
+2024-01-30,Vitamin D3 1000IU,Vitamin,20,₹15.00,₹300.00,Winter,1
+2024-02-05,Paracetamol 500mg,Pain Relief,30,₹2.50,₹75.00,Winter,2
+2024-02-10,Cough Syrup 100ml,Cough Relief,12,₹45.00,₹540.00,Winter,2
+2024-02-15,Amoxicillin 250mg,Antibiotic,18,₹5.00,₹90.00,Winter,2
+2024-02-20,Cetirizine 10mg,Antihistamine,15,₹3.75,₹56.25,Winter,2
+2024-02-25,Vitamin D3 1000IU,Vitamin,25,₹15.00,₹375.00,Winter,2
+2024-03-01,Paracetamol 500mg,Pain Relief,35,₹2.50,₹87.50,Spring,3
+2024-03-05,Cetirizine 10mg,Antihistamine,20,₹3.75,₹75.00,Spring,3
+2024-03-10,Loratadine 10mg,Antihistamine,18,₹4.00,₹72.00,Spring,3
+2024-03-15,Cough Syrup 100ml,Cough Relief,6,₹45.00,₹270.00,Spring,3
+2024-03-20,Amoxicillin 250mg,Antibiotic,12,₹5.00,₹60.00,Spring,3
+2024-03-25,Vitamin D3 1000IU,Vitamin,30,₹15.00,₹450.00,Spring,3
+2024-04-01,Cetirizine 10mg,Antihistamine,25,₹3.75,₹93.75,Spring,4
+2024-04-05,Loratadine 10mg,Antihistamine,22,₹4.00,₹88.00,Spring,4
+2024-04-10,Paracetamol 500mg,Pain Relief,28,₹2.50,₹70.00,Spring,4
+2024-04-15,Amoxicillin 250mg,Antibiotic,10,₹5.00,₹50.00,Spring,4
+2024-04-20,Vitamin D3 1000IU,Vitamin,35,₹15.00,₹525.00,Spring,4
+2024-04-25,Cetirizine 10mg,Antihistamine,30,₹3.75,₹112.50,Spring,4
+2024-05-01,Loratadine 10mg,Antihistamine,28,₹4.00,₹112.00,Spring,5
+2024-05-05,Cetirizine 10mg,Antihistamine,32,₹3.75,120.00,Spring,5
+2024-05-10,Paracetamol 500mg,Pain Relief,22,₹2.50,₹55.00,Spring,5
+2024-05-15,Vitamin D3 1000IU,Vitamin,40,₹15.00,₹600.00,Spring,5
+2024-05-20,Loratadine 10mg,Antihistamine,35,₹4.00,₹140.00,Spring,5
+2024-05-25,Amoxicillin 250mg,Antibiotic,8,₹5.00,₹40.00,Spring,5
+2024-06-01,Cetirizine 10mg,Antihistamine,38,₹3.75,₹142.50,Summer,6
+2024-06-05,Loratadine 10mg,Antihistamine,40,₹4.00,₹160.00,Summer,6
+2024-06-10,Paracetamol 500mg,Pain Relief,20,₹2.50,₹50.00,Summer,6
+2024-06-15,Vitamin D3 1000IU,Vitamin,45,₹15.00,₹675.00,Summer,6
+2024-06-20,Cetirizine 10mg,Antihistamine,42,₹3.75,₹157.50,Summer,6
+2024-06-25,Loratadine 10mg,Antihistamine,45,₹4.00,₹180.00,Summer,6
+2024-07-01,Cetirizine 10mg,Antihistamine,48,₹3.75,₹180.00,Summer,7
+2024-07-05,Loratadine 10mg,Antihistamine,50,₹4.00,₹200.00,Summer,7
+2024-07-10,Paracetamol 500mg,Pain Relief,18,₹2.50,₹45.00,Summer,7
+2024-07-15,Vitamin D3 1000IU,Vitamin,50,₹15.00,₹750.00,Summer,7
+2024-07-20,Cetirizine 10mg,Antihistamine,52,₹3.75,₹195.00,Summer,7
+2024-07-25,Loratadine 10mg,Antihistamine,55,₹4.00,₹220.00,Summer,7
+2024-08-01,Cetirizine 10mg,Antihistamine,55,₹3.75,₹206.25,Summer,8
+2024-08-05,Loratadine 10mg,Antihistamine,58,₹4.00,₹232.00,Summer,8
+2024-08-10,Paracetamol 500mg,Pain Relief,16,₹2.50,₹40.00,Summer,8
+2024-08-15,Vitamin D3 1000IU,Vitamin,55,₹15.00,₹825.00,Summer,8
+2024-08-20,Cetirizine 10mg,Antihistamine,60,₹3.75,₹225.00,Summer,8
+2024-08-25,Loratadine 10mg,Antihistamine,62,₹4.00,₹248.00,Summer,8
+2024-09-01,Cetirizine 10mg,Antihistamine,45,₹3.75,₹168.75,Monsoon,9
+2024-09-05,Loratadine 10mg,Antihistamine,48,₹4.00,₹192.00,Monsoon,9
+2024-09-10,Cough Syrup 100ml,Cough Relief,15,₹45.00,₹675.00,Monsoon,9
+2024-09-15,Paracetamol 500mg,Pain Relief,25,₹2.50,62.50,Monsoon,9
+2024-09-20,Amoxicillin 250mg,Antibiotic,20,₹5.00,₹100.00,Monsoon,9
+2024-09-25,Cetirizine 10mg,Antihistamine,50,₹3.75,₹187.50,Monsoon,9
+2024-10-01,Cough Syrup 100ml,Cough Relief,18,₹45.00,₹810.00,Monsoon,10
+2024-10-05,Paracetamol 500mg,Pain Relief,30,₹2.50,₹75.00,Monsoon,10
+2024-10-10,Amoxicillin 250mg,Antibiotic,25,₹5.00,₹125.00,Monsoon,10
+2024-10-15,Cetirizine 10mg,Antihistamine,35,₹3.75,₹131.25,Monsoon,10
+2024-10-20,Loratadine 10mg,Antihistamine,38,₹4.00,₹152.00,Monsoon,10
+2024-10-25,Cough Syrup 100ml,Cough Relief,20,₹45.00,₹900.00,Monsoon,10
+2024-11-01,Cough Syrup 100ml,Cough Relief,22,₹45.00,₹990.00,Monsoon,11
+2024-11-05,Paracetamol 500mg,Pain Relief,35,₹2.50,₹87.50,Monsoon,11
+2024-11-10,Amoxicillin 250mg,Antibiotic,30,₹5.00,₹150.00,Monsoon,11
+2024-11-15,Cetirizine 10mg,Antihistamine,28,₹3.75,₹105.00,Monsoon,11
+2024-11-20,Loratadine 10mg,Antihistamine,32,₹4.00,₹128.00,Monsoon,11
+2024-11-25,Cough Syrup 100ml,Cough Relief,25,₹45.00,₹1125.00,Monsoon,11
+2024-12-01,Cough Syrup 100ml,Cough Relief,28,₹45.00,₹1260.00,Winter,12
+2024-12-05,Paracetamol 500mg,Pain Relief,40,₹2.50,₹100.00,Winter,12
+2024-12-10,Amoxicillin 250mg,Antibiotic,35,₹5.00,₹175.00,Winter,12
+2024-12-15,Vitamin D3 1000IU,Vitamin,60,₹15.00,₹900.00,Winter,12
+2024-12-20,Cetirizine 10mg,Antihistamine,25,₹3.75,₹93.75,Winter,12
+2024-12-25,Cough Syrup 100ml,Cough Relief,30,₹45.00,₹1350.00,Winter,12
+2024-12-30,Paracetamol 500mg,Pain Relief,45,₹2.50,₹112.50,Winter,12

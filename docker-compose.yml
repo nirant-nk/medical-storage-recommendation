@@ -1,0 +1,30 @@
+version: '3.9'
+
+services:
+  # SQLite is used instead of MySQL - no database container needed
+
+  api:
+    build: ./backend
+    container_name: pharmacy_api
+    environment:
+      DATABASE_URL: sqlite:///./dev.db
+      JWT_SECRET_KEY: supersecret_change_me
+      JWT_ALGORITHM: HS256
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+
+  frontend:
+    build: ./frontend
+    container_name: pharmacy_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+    volumes:
+      - ./frontend:/usr/share/nginx/html
+
+# No volumes needed for SQLite
+
+
